@@ -1,8 +1,8 @@
 import Image from "next/image";
 import React from "react";
-import CardImg1 from "@/public/assets/unsplash_hHdHCfAifHU.png";
-import CardImg2 from "@/public/assets/unsplash_dEGu-oCuB1Y.png";
-import CardImg3 from "@/public/assets/unsplash_tVEqStC2uz8.png";
+//import CardImg1 from "@/public/assets/unsplash_hHdHCfAifHU.png";
+//import CardImg2 from "@/public/assets/unsplash_dEGu-oCuB1Y.png";
+//import CardImg3 from "@/public/assets/unsplash_tVEqStC2uz8.png";
 import { BsStopwatch } from "react-icons/bs";
 import { GrLineChart } from "react-icons/gr";
 import { MdArrowForwardIos } from "react-icons/md";
@@ -22,7 +22,7 @@ const HeroSectionSixth = () => {
         <div className="grid grid-cols-1 sm::grid-cols-2 md:grid-cols-2 xl:grid-cols-3 gap-7 px-6 sm:px-10 md:px-20 xl:px-32">
           <div className="flex flex-col justify-center items-center bg-gray-50 p-3">
             <div className="relative">
-              <Image src={CardImg1} alt="Card img" className="" />
+              <Image src="/unsplash_hHdHCfAifHU.png"  width={400} height={200} alt="Card img" className="" />
               <span className=" text-white bg-red-500 text-xs absolute top-3 left-2 p-[1px] px-[3px]">
                 NEW
               </span>
@@ -58,7 +58,7 @@ const HeroSectionSixth = () => {
           </div>
           <div className="flex flex-col justify-center items-center bg-gray-50 p-3">
             <div className="relative">
-              <Image src={CardImg2} alt="Card img" className="" />
+              <Image src="/unsplash_dEGu-oCuB1Y.png" width={400} height={200}  alt="Card img" className="" />
               <span className=" text-white bg-red-500 text-xs absolute top-3 left-2 p-[1px] px-[3px]">
                 NEW
               </span>
@@ -94,7 +94,7 @@ const HeroSectionSixth = () => {
           </div>
           <div className="flex flex-col justify-center items-center bg-gray-50 p-3">
             <div className="relative">
-              <Image src={CardImg3} alt="Card img" className="" />
+              <Image src="/unsplash_tVEqStC2uz8.png" width={400} height={200} alt="Card img" className="" />
               <span className=" text-white bg-red-500 text-xs absolute top-3 left-2 p-[1px] px-[3px]">
                 NEW
               </span>

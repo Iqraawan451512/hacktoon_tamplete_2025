@@ -1,5 +1,5 @@
 import React from "react";
-import ProductImg1 from "@/public/assets/unsplash_QANOF9iJlFs.png";
+//import ProductImg1 from "@/public/assets/unsplash_QANOF9iJlFs.png";
 import Image from "next/image";
 import { MdArrowForwardIos } from "react-icons/md";
 
@@ -8,7 +8,8 @@ const ProductSecondSection = () => {
     <>
       <div className="pt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-y-10 gap-x-14 px-5 sm:px-10 md:px-[60px] lg:px-[30px] xl:px-[70px] 2xl:px-[80px]">
         <div>
-          <Image src={ProductImg1} alt="img" />
+          
+          <Image src="/unsplash_QANOF9iJlFs.png" alt="img"  width={400} height={200} className=" hover:brightness-125 transition duration-300"/>
         </div>
         <div className="text-xs md:text-sm flex flex-col justify-start items-start px-6 gap-4 text-gray-600">
           <h2 className="text-base md:text-xl font-semibold">

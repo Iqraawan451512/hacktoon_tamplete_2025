@@ -1,9 +1,9 @@
 import Image from "next/image";
 import React from "react";
-import VideoImg from "@/public/assets/Video card (1).png";
-import CardImg1 from "@/public/assets/card-item (1).png";
-import CardImg2 from "@/public/assets/card-item (2).png";
-import CardImg3 from "@/public/assets/col-md-4 (7).png";
+//import VideoImg from "@/public/assets/Video card (1).png";
+//import CardImg1 from "@/public/assets/card-item (1).png";
+//import CardImg2 from "@/public/assets/card-item (2).png";
+//import CardImg3 from "@/public/assets/col-md-4 (7).png";
 
 const AboutHeroSecond = () => {
   return (
@@ -42,7 +42,7 @@ const AboutHeroSecond = () => {
       </div>
 
       <div>
-        <Image src={VideoImg} alt="img" className="py-36" />
+        <Image src="/Video card (1).png" width={100} height={100} alt="img" className="py-36" />
       </div>
 
       <div className="flex flex-col justify-center items-center gap-5">
@@ -54,9 +54,9 @@ const AboutHeroSecond = () => {
           </p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 gap-y-20 p-5">
-          <Image src={CardImg1} alt="img" />
-          <Image src={CardImg2} alt="img" />
-          <Image src={CardImg3} alt="img" />
+          <Image src="/card-item (1).png" width={400} height={200} alt="img" className="hover:brightness-105 transition duration-300" />
+          <Image src="/card-item (2).png" width={400} height={200} alt="img" className="hover:brightness-125 transition duration-300" />
+          <Image src="/col-md-4 (7).png" width={400} height={200} alt="img" className="hover:brightness-125 transition duration-300" />
         </div>
       </div>
     </div>

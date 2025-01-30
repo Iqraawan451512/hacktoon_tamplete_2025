@@ -1,16 +1,18 @@
 import Image from "next/image";
 import React from "react";
-import HeroSectionFifthImg from "@/public/assets/none.png";
+//import HeroSectionFifthImg from "../../../public/assets/none.png";
 import Link from "next/link";
 
 const HeroSectionFifth = () => {
   return (
     <div className="w-full flex justify-center items-center ">
       <div className="w-full flex flex-col-reverse sm:flex-row justify-center items-center gap-y-10 md:gap-10">
-        <Image
-          src={HeroSectionFifthImg}
-          className="sm:ml-9 md:ml-16 lg:ml-28 xl:ml-40 w-3/4 sm:w-1/4 "
+       <Image
+         src="/none.png"
+          className="sm:ml-9 lg:mt-[8rem] md:ml-16 lg:ml-28 xl:ml-40 w-3/4 sm:w-1/4 "
           alt="Hero Img"
+          width={200}
+          height={300}
         />
         <div className="flex flex-col items-center md:items-start justify-center mt-16 gap-6">
           <p className="uppercase text-gray-400">summer 2020</p>

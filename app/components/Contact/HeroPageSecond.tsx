@@ -2,7 +2,7 @@ import React from "react";
 import { FaLocationDot } from "react-icons/fa6";
 import { FiPhone } from "react-icons/fi";
 import { IoIosMail } from "react-icons/io";
-import ArrowImg from "@/public/assets/Arrow 2.png";
+//import ArrowImg from "@/public/assets/Arrow 2.png";
 import Image from "next/image";
 
 const HeroPageSecond = () => {
@@ -57,7 +57,7 @@ const HeroPageSecond = () => {
       </div>
 
       <div className="pt-28 flex flex-col justify-center items-center text-center gap-4">
-        <Image src={ArrowImg} alt="img" className="w-1/5 md:w-2/12 lg:w-1/12 pr-10" />
+        <Image src="/Arrow 2.png" width={100} height={100} alt="img" className="w-1/5 md:w-2/12 lg:w-1/12 pr-10" />
         <p className="uppercase text-gray-900">We Can't wait to meet you</p>
         <h1 className="text-xl lg:text-2xl font-bold text-gray-900">
           Let's Talk

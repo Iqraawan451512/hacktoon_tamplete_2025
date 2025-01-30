@@ -1,7 +1,7 @@
 import Image from "next/image";
 import React from "react";
 import { MdArrowForwardIos } from "react-icons/md";
-import iconImg from "@/public/assets/icons.png";
+//import iconImg from "@/public/assets/icons.png";
 
 const PriceFAQ = () => {
   return (
@@ -104,7 +104,7 @@ const PriceFAQ = () => {
           Try for free
         </button>
         <div className="w-2/4 md:w-1/4">
-          <Image src={iconImg} alt="Img" />
+          <Image src="/icons.png" width={100} height={100} alt="Img" />
         </div>
       </div>
     </div>

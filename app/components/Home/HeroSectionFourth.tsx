@@ -1,6 +1,6 @@
 import Image from "next/image";
 import React from "react";
-import HeroImg from "@/public/assets/shop-hero-2-png-picture-1 (1).png";
+//import HeroImg from "@/public/assets/shop-hero-2-png-picture-1 (1).png";
 import Link from "next/link";
 
 const HeroSectionFourth = () => {
@@ -22,7 +22,7 @@ const HeroSectionFourth = () => {
           </div>
         </div>
 
-        <Image src={HeroImg} className="w-3/4 mt-7 sm:mt-0 sm:w-1/4" alt="IMG" />
+        <Image src="/shop-hero-2-png-picture-1 (1).png"  width={100} height={100}  className="w-3/4 mt-7 sm:mt-0 sm:w-1/4" alt="IMG" />
       </div>
     </div>
   );

@@ -2,12 +2,12 @@ import Image from "next/image";
 import React from "react";
 import { FiToggleLeft } from "react-icons/fi";
 import { TiTick } from "react-icons/ti";
-import IconImg1 from "@/public/assets/col-md-2.png";
-import IconImg2 from "@/public/assets/fa-brands-2.png";
-import IconImg3 from "@/public/assets/fa-brands-3.png";
-import IconImg4 from "@/public/assets/fa-brands-4.png";
-import IconImg5 from "@/public/assets/fa-brands-5.png";
-import IconImg6 from "@/public/assets/fa-brands-6.png";
+//import IconImg1 from "@/public/assets/col-md-2.png";
+//import IconImg2 from "@/public/assets/fa-brands-2.png";
+//import IconImg3 from "@/public/assets/fa-brands-3.png";
+//import IconImg4 from "@/public/assets/fa-brands-4.png";
+//import IconImg5 from "@/public/assets/fa-brands-5.png";
+//import IconImg6 from "@/public/assets/fa-brands-6.png";
 
 const PriceHome = () => {
   return (
@@ -204,31 +204,41 @@ const PriceHome = () => {
       </h2>
 
       <div className="w-full grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 place-items-center gap-y-48 gap-x-10 py-16 p-20 gap-10 ">
-        <Image src={IconImg1} alt="Img" className="w-[2000px] md:h-[100px]" />
+        <Image src="/col-md-2.png" width={100} height={100} alt="Img" className="w-[2000px] md:h-[100px]" />
         <Image
-          src={IconImg2}
+          src="/fa-brands-2.png"
           alt="Img"
           className="w-[150px] md:w-[170px] xl:w-[200px]"
+          width={100}
+          height={100}
         />
         <Image
-          src={IconImg3}
+          src="/fa-brands-3.png"
           alt="Img"
           className="w-[150px] md:w-[170px] xl:w-[200px]"
+          width={100}
+          height={100}
         />
         <Image
-          src={IconImg4}
+          src="/fa-brands-4.png"
           alt="Img"
           className="w-[150px] md:w-[170px] xl:w-[200px]"
+          width={100}
+          height={100}
         />
         <Image
-          src={IconImg5}
+          src="/fa-brands-5.png"
           alt="Img"
           className="w-[150px] md:w-[170px] xl:w-[200px]"
+          width={100}
+          height={100}
         />
         <Image
-          src={IconImg6}
+          src="/fa-brands-6.png"
           className="w-[150px] md:w-[170px] xl:w-[200px]"
           alt="Img"
+          width={100}
+          height={100}
         />
       </div>
     </div>

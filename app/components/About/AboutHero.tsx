@@ -1,6 +1,6 @@
 import React from "react";
 import Image from "next/image";
-import AboutHeroImg from "@/public/assets/none (3).png";
+//import AboutHeroImg from "@/public/assets/none (3).png";
 
 export default function AboutHero() {
   return (
@@ -23,9 +23,10 @@ export default function AboutHero() {
         <div className="relative w-4/5 sm:w-3/5 md:w-2/5">
           <div className="absolute -top-8 -left-8 bg-pink-100 w-40 h-40 rounded-full"></div>
           <Image
-            src={AboutHeroImg} // Replace with your image URL
+            src="/none (3).png" // Replace with your image URL
             alt="Shopping Woman"
-            className="relative z-10"
+            className="relative z-10 hover:transition-opacity transition-transform duration-500 opacity-80 hover:opacity-100 hover:scale-105"
+            width={450} height={200}
           />
         </div>
       </div>

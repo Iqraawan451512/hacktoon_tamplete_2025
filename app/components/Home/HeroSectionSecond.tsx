@@ -1,9 +1,9 @@
 import Image from "next/image";
 import React from "react";
-import FilterImg1 from "@/public/assets/filter2.png";
-import FilterImg2 from "@/public/assets/filter1.png";
-import FilterImg4 from "@/public/assets/filter3.png";
-import FilterImg3 from "@/public/assets/filter4.png";
+//import FilterImg1 from "@/public/assets/filter2.png";
+//import FilterImg2 from "@/public/assets/filter1.png";
+//import FilterImg4 from "@/public/assets/filter3.png";
+//import FilterImg3 from "@/public/assets/filter4.png";
 
 const HeroSectionSecond = () => {
   return (
@@ -14,7 +14,9 @@ const HeroSectionSecond = () => {
       </p>
       <div className="flex flex-col sm:flex-row justify-center items-center gap-4 px-18 gap-y-6">
         <div>
-          <Image src={FilterImg1} alt="Filter Img" />
+          
+          <Image src="/filter2.png" width={400} height={100} alt="Filter Img" className="hover:brightness-125 transition duration-300" />
+
           <div className="mt-[-60px]">
             <div className="bg-white opacity-90  px-6 py-2 text-xl font-semibold">
               <h2 className=" ">MEN</h2>
@@ -22,20 +24,20 @@ const HeroSectionSecond = () => {
           </div>
         </div>
         <div>
-          <Image src={FilterImg2} alt="Filter Img" />
+         <Image src="/filter1.png" width={190} height={100} alt="Filter Img" className="hover:brightness-125 transition duration-300" />
           <div className="bg-white mt-[-60px] opacity-90  px-6 py-2 text-xl font-semibold">
             <h2>WOMEN</h2>
           </div>
         </div>
         <div className="flex flex-col justify-center items-center gap-3 gap-y-4">
           <div>
-            <Image src={FilterImg3} alt="Filter Img" />
+             <Image src="/filter4.png" width={200} height={100} alt="Filter Img" className="hover:brightness-125 transition duration-300" />
             <div className="bg-white mt-[-60px] opacity-90 px-4 py-2 text-xl font-semibold">
               <h2>ACCESSORIES</h2>
             </div>
           </div>
           <div className="mt-4">
-            <Image src={FilterImg4} alt="Filter Img" />
+           <Image src="/filter3.png" width={200} height={100} alt="Filter Img " className="hover:brightness-125 transition duration-300" />
             <div className="bg-white mt-[-60px] opacity-90 px-4 py-2 text-xl font-semibold">
               <h2>KIDS</h2>
             </div>

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import React from "react";
-import AboutHeroImg from "@/public/assets/heroimg1.png";
-import IconImg from "@/public/assets/icons.png";
+//import AboutHeroImg from "@/public/assets/heroimg1.png";
+//import IconImg from "@/public/assets/icons.png";
 
 const HeroPage = () => {
   return (
@@ -17,7 +17,7 @@ const HeroPage = () => {
           </p>
           <h2 className="xl:text-xl font-bold">Phone ; +451 215 215 </h2>
           <h2 className="xl:text-xl font-bold">Fax : +451 215 215</h2>
-          <Image src={IconImg} className="w-2/4" alt="Icon Img" />
+          <Image src="/icons.png" width={100} height={100} className="w-2/4" alt="Icon Img" />
           <button className="mt-6 bg-blue-600 text-white px-2 py-1 md:px-4 md:py-2 lg:px-6 lg:py-3 rounded-md">
             Get Quote Now
           </button>
@@ -26,9 +26,11 @@ const HeroPage = () => {
         {/* Image Section */}
         <div className="relative w-4/5 sm:w-3/5 md:w-2/5 ">
           <Image
-            src={AboutHeroImg}
+            src="/heroimg1.png"
             alt="Shopping Woman"
             className="relative z-10"
+            width={500}
+            height={100}
           />
         </div>
       </div>

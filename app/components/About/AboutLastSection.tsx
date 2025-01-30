@@ -1,6 +1,6 @@
 import Image from "next/image";
 import React from "react";
-import Icons from "@/public/assets/icons.png";
+//import Icons from "@/public/assets/icons.png";
 
 const AboutLastSection = () => {
   return (
@@ -17,7 +17,7 @@ const AboutLastSection = () => {
           Try it free now
         </button>
         <div className="flex justify-center items-center py-5">
-          <Image src={Icons} alt="icons" className="w-2/4" />
+          <Image src="/icons.png"  width={100} height={100}  alt="icons" className="w-2/4" />
         </div>
       </div>
     </div>

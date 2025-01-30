@@ -47,9 +47,14 @@ const HeroSectionThird = async () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-y-20 sm:gap-x-10 md:gap-x-5 lg:gap-x-10 gap-8">
         {products.map((data: IProduct) => {
           return <div key={data._id} className="flex flex-col justify-center gap-2 items-center">
-            <div className="w-[230px]">
+            <div className="w-[230px] h-[130px] overflow-hidden">
               <Link href={`/${data._id}`} >
-                <Image src={data.imageUrl} alt={data.title} width={225} height={100}  />
+                <Image src={data.imageUrl}
+                 alt={data.title}
+                  width={230}
+                   height={150} 
+                   className="w-full h-full object-cover hover:opacity-75 transition  duration-300" 
+                  />
               </Link>
             </div>
             <h2 className="font-semibold">{data.title}</h2>

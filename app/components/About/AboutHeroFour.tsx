@@ -1,6 +1,6 @@
 import Image from "next/image";
 import React from "react";
-import AboutHeroImg from "@/public/assets/aboutimg.png"
+//import AboutHeroImg from "@/public/assets/aboutimg.png"
 
 const AboutHeroFour = () => {
   return (
@@ -22,10 +22,12 @@ const AboutHeroFour = () => {
 
           <div className="relative w-full  md:w-2/5">
             <Image
-              src={AboutHeroImg} // Replace with your image URL
+              src="/aboutimg.png" // Replace with your image URL
               alt="Shopping Woman"
-              className="relative z-10"
-            />
+              className="relative z-10 "
+              width={800}
+              height={400}
+              />
           </div>
         </div>
       </section>
