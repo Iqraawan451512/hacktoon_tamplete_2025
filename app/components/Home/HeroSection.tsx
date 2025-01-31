@@ -8,7 +8,7 @@ const HeroSection = () => {
       className="w-full h-[100vh] bg-cover bg-center"
      
       style={{
-        backgroundImage: "url('/shop-hero-1-product-slide-1.jpg')",
+        backgroundImage: "url('/shop-hero-1-product-slide-1.jpg') ",
         
       }}
     >
